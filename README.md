@@ -22,17 +22,21 @@
 
 API disponible sur http://localhost:3000
 
-Documentation: http://localhost:300/api/docs
+Documentation:  http://localhost:3000/docs
 
 ## Configuration
 
 - Configuration DB: voir `readme.md`de back_env
-- Créer un fichier `.env` à la racine avec les variables `DATABASE_URL` et `PORT` qui seront utilisées par le
-  serveur
+- Variables utilisées :
+
+| Variable | Description |
+|-----------|-------------|
+| PORT | Port d'écoute de l'API |
+| DATABASE_URL | Chaîne de connexion PostgreSQL |
 
 ## Tests
 
-`npm test` - Tests unitaires + intégration
+Les tests n'ont pas été implémentés dans le cadre de cet exercice.
 
 ## Architecture
 
